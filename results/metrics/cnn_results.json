@@ -1,0 +1,17 @@
+{
+    "model_name": "Baseline CNN",
+    "total_parameters": 424522,
+    "epochs_completed": 20,
+    "best_epoch": 18,
+    "best_validation_accuracy": 0.5201048851013184,
+    "best_validation_loss": 1.4396207332611084,
+    "test_accuracy": 0.5353711843490601,
+    "test_loss": 1.4230561256408691,
+    "macro_precision": 0.5716989735815398,
+    "macro_recall": 0.5066329899645499,
+    "macro_f1": 0.5120964084994053,
+    "weighted_f1": 0.5397898068635404,
+    "cpu_training_time_minutes": 10.48,
+    "gpu_training_time_minutes": 8.371342885494233,
+    "total_training_time_minutes": 18.851342885494233
+}

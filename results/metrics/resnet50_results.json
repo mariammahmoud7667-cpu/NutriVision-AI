@@ -1,0 +1,22 @@
+{
+    "model_name": "ResNet50",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "total_parameters": 23851274,
+    "selected_stage": "Fine-Tuning",
+    "feature_extraction_epochs": 10,
+    "fine_tuning_epochs": 11,
+    "total_epochs": 21,
+    "best_epoch_in_selected_stage": 6,
+    "best_global_epoch": 16,
+    "best_validation_accuracy": 0.873251736164093,
+    "best_validation_loss": 0.4633736312389374,
+    "highest_observed_validation_accuracy": 0.873251736164093,
+    "feature_training_time_minutes": 5.43489283323288,
+    "finetune_training_time_minutes": 6.674395477771759,
+    "total_training_time_minutes": 12.109288311004638,
+    "test_evaluation": "Pending"
+}

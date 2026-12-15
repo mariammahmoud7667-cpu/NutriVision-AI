@@ -1,0 +1,265 @@
+/* NutriVision AI - Final UI Design */
+
+:root {
+    --primary: #236B48;
+    --background: #F5F7F2;
+    --text: #183D2B;
+    --muted: #65786B;
+    --border: #DDE6DA;
+}
+
+/* Global background */
+
+.stApp {
+    background: #F5F7F2;
+    color: #183D2B;
+}
+
+/* Main layout */
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #E4ECE3;
+    border-right: 1px solid #D6E1D5;
+    width: 240px !important;
+    min-width: 240px !important;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 23px !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 5px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #D5E4D5;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background: #CDE1CF;
+    font-weight: 700;
+}
+
+/* Typography */
+
+h1 {
+    font-size: 36px !important;
+    font-weight: 800 !important;
+    color: #183D2B !important;
+    letter-spacing: -1.2px;
+}
+
+h2 {
+    font-size: 27px !important;
+    font-weight: 700 !important;
+    color: #183D2B !important;
+}
+
+h3 {
+    font-size: 19px !important;
+    color: #236B48 !important;
+    font-weight: 650 !important;
+}
+
+/* Statistics cards */
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid #DDE6DA;
+    box-shadow: 0 3px 12px rgba(24, 61, 43, 0.04);
+    min-height: 100px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(18px, 2vw, 29px) !important;
+    font-weight: 750 !important;
+    color: #236B48 !important;
+}
+
+[data-testid="stMetricValue"] > div {
+    overflow: visible !important;
+    white-space: normal !important;
+    text-overflow: unset !important;
+    overflow-wrap: anywhere;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 13px !important;
+}
+
+/* Sidebar statistics */
+
+[data-testid="stSidebar"] [data-testid="stMetric"] {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 6px 10px;
+    min-height: 0;
+}
+
+/* Containers */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border: 1px solid #DDE6DA !important;
+    border-radius: 16px !important;
+    box-shadow: 0 3px 12px rgba(24, 61, 43, 0.03);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]
+[data-testid="stMetric"] {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 5px;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 10px !important;
+    min-height: 44px;
+    font-weight: 650;
+    transition: all 0.2s ease;
+}
+
+.stButton > button[kind="primary"] {
+    background: #236B48;
+    color: #FFFFFF;
+    border: none;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: #194F35;
+    color: #FFFFFF;
+}
+
+.stButton > button:hover {
+    border-color: #236B48;
+    box-shadow: 0 3px 10px rgba(35, 107, 72, 0.12);
+}
+
+.stButton > button:disabled {
+    background: #DCE5DA;
+    color: #65786B;
+}
+
+/* Images */
+
+[data-testid="stImage"] img {
+    border-radius: 14px;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+/* Image uploader */
+
+[data-testid="stFileUploaderDropzone"] {
+    background: #FFFFFF;
+    border: 2px dashed #A9C7B2;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+/* Input fields */
+
+[data-baseweb="input"],
+[data-baseweb="select"] {
+    border-radius: 10px !important;
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Tabs */
+
+[data-baseweb="tab-list"] {
+    gap: 15px;
+}
+
+[data-baseweb="tab"] {
+    font-weight: 600;
+}
+
+/* Progress bars */
+
+.stProgress > div > div > div > div {
+    background-color: #236B48;
+}
+
+/* Charts */
+
+[data-testid="stPlotlyChart"] {
+    border-radius: 16px;
+}
+
+/* Vertical spacing */
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.65rem;
+}
+
+hr {
+    margin-top: 0.8rem !important;
+    margin-bottom: 0.8rem !important;
+    border-color: #DCE5DA !important;
+}
+
+/* Header */
+
+[data-testid="stHeader"] {
+    background: #F5F7F2;
+}
+
+/* Captions */
+
+[data-testid="stCaptionContainer"] {
+    color: #65786B;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+
+    .block-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    h1 {
+        font-size: 30px !important;
+    }
+
+    h2 {
+        font-size: 23px !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 21px !important;
+    }
+}

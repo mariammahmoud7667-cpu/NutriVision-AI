@@ -1,0 +1,98 @@
+{
+    "project_name": "NutriVision AI",
+    "strategy": "Weighted Soft Voting",
+    "num_classes": 10,
+    "class_names": [
+        "chicken_curry",
+        "chicken_wings",
+        "fried_rice",
+        "grilled_salmon",
+        "hamburger",
+        "ice_cream",
+        "pizza",
+        "ramen",
+        "steak",
+        "sushi"
+    ],
+    "class_mapping": {
+        "chicken_curry": 0,
+        "chicken_wings": 1,
+        "fried_rice": 2,
+        "grilled_salmon": 3,
+        "hamburger": 4,
+        "ice_cream": 5,
+        "pizza": 6,
+        "ramen": 7,
+        "steak": 8,
+        "sushi": 9
+    },
+    "models": {
+        "EfficientNetB0": {
+            "filename": "best_efficientnetb0.keras",
+            "input_size": [
+                224,
+                224
+            ],
+            "weight": 0.3
+        },
+        "EfficientNetB3": {
+            "filename": "best_efficientnetb3.keras",
+            "input_size": [
+                300,
+                300
+            ],
+            "weight": 0.4
+        },
+        "ResNet50": {
+            "filename": "best_resnet50.keras",
+            "input_size": [
+                224,
+                224
+            ],
+            "weight": 0.3
+        }
+    },
+    "preprocessing": {
+        "color_mode": "RGB",
+        "channels": 3,
+        "pixel_range": [
+            0,
+            255
+        ],
+        "normalization": "Embedded in models"
+    },
+    "optimization": {
+        "method": "Grid Search",
+        "weight_step": 0.1,
+        "combinations_tested": 66,
+        "selection_dataset": "Validation",
+        "selection_metric": "Accuracy",
+        "tie_breaker": "Log Loss"
+    },
+    "validation_metrics": {
+        "Accuracy": 0.9274475524475524,
+        "Macro Precision": 0.9250251102572526,
+        "Macro Recall": 0.9252282913165267,
+        "Macro F1": 0.9247645330539772,
+        "Log Loss": 0.2595955548511038
+    },
+    "test_evaluation": "Completed",
+    "test_metrics": {
+        "validation_accuracy": 0.9274475524475524,
+        "test_accuracy": 0.9152838427947598,
+        "macro_precision": 0.9094177334360223,
+        "macro_recall": 0.9074259244258037,
+        "macro_f1": 0.9075507702617804,
+        "weighted_f1": 0.9153523397698881,
+        "log_loss": 0.2922801791225129,
+        "macro_auc": 0.9935913709902767,
+        "micro_auc": 0.9945854918437441,
+        "weighted_auc": 0.994228446522326,
+        "total_parameters": 39047664,
+        "prediction_time_seconds": 43.58591532299977,
+        "average_time_per_image_ms": 38.06630159213954,
+        "images_per_second": 26.269954216053762,
+        "correct_predictions": 1048,
+        "incorrect_predictions": 97
+    }
+}

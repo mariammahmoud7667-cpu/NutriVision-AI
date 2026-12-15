@@ -1,0 +1,6 @@
+{
+    "Baseline CNN": 424522,
+    "EfficientNetB0": 4214829,
+    "EfficientNetB3": 10981561,
+    "ResNet50": 23851274
+}

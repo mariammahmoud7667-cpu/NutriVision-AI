@@ -1,0 +1,11 @@
+,chicken_curry,chicken_wings,fried_rice,grilled_salmon,hamburger,ice_cream,pizza,ramen,steak,sushi
+chicken_curry,62,1,3,2,0,0,2,4,1,0
+chicken_wings,2,133,0,2,1,2,0,0,9,1
+fried_rice,5,1,132,3,1,1,0,5,2,0
+grilled_salmon,4,3,1,87,2,0,0,4,9,3
+hamburger,0,2,0,0,69,1,0,1,2,0
+ice_cream,1,1,0,1,2,142,0,1,1,1
+pizza,0,0,0,1,2,1,101,0,0,1
+ramen,1,0,3,0,0,1,0,144,1,0
+steak,3,3,0,10,2,1,0,1,81,0
+sushi,0,0,0,3,2,3,1,1,0,65

@@ -1,0 +1,11 @@
+food_class,display_name,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,reference_food,source_url
+chicken_curry,Chicken Curry,107.0,6.5,6.5,6.5,Chicken curry,https://foodfactly.com/en/foods/chicken-curry/
+chicken_wings,Chicken Wings,321.0,26.1,2.4,22.2,Fried flour-coated chicken wings,https://geteatai.com/nutrition-facts/chicken-wings
+fried_rice,Fried Rice,173.0,7.3,27.6,3.7,Chicken fried rice,https://foodfantasy.in/foods/chicken-fried-rice-usda/
+grilled_salmon,Grilled Salmon,206.0,22.1,0.0,12.35,"Atlantic farmed salmon, cooked dry heat",https://www.getkalohealth.com/food/100g-salmon
+hamburger,Hamburger,297.0,16.5,31.5,12.0,"Hamburger, single regular patty, plain",https://calorie-counter.net/foods/hamburger-single-regular-patty-plain/
+ice_cream,Ice Cream,207.0,3.5,23.6,11.0,Vanilla ice cream,https://whatyoueat.io/foods/167575
+pizza,Pizza,266.0,11.4,33.3,9.7,Cheese pizza,https://calortracker.com/nutrition/mixed-dishes
+ramen,Ramen,66.0,1.5,9.0,2.6,"Ramen noodle soup, water added",https://foodfactly.com/en/foods/soup-ramen-noodles-water-added/
+steak,Steak,183.0,30.6,0.0,5.79,Broiled lean top sirloin steak,https://youcal.app/calories-in/sirloin-steak/
+sushi,Sushi,94.0,2.9,18.4,0.7,California roll,https://calortracker.com/nutrition/mixed-dishes

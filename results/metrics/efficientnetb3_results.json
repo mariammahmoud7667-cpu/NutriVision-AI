@@ -1,0 +1,22 @@
+{
+    "model_name": "EfficientNetB3",
+    "input_shape": [
+        300,
+        300,
+        3
+    ],
+    "total_parameters": 10981561,
+    "selected_stage": "Fine-Tuning",
+    "feature_extraction_epochs": 10,
+    "fine_tuning_epochs": 13,
+    "total_epochs": 23,
+    "best_epoch_in_selected_stage": 8,
+    "best_global_epoch": 18,
+    "best_validation_accuracy": 0.9178321957588196,
+    "best_validation_loss": 0.2849150896072387,
+    "highest_observed_validation_accuracy": 0.9178321957588196,
+    "feature_training_time_minutes": 11.412804838021597,
+    "finetune_training_time_minutes": 14.591801150639851,
+    "total_training_time_minutes": 26.00460598866145,
+    "test_evaluation": "Pending"
+}
